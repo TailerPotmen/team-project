@@ -51,8 +51,12 @@ int main() {
 		case 3: {
     			double a;
     			cout << "Введите сторону куба a: ";
-    			cin >> a;
-        		cout << "Диагональ = " << cubeDiagonal(a) << "\n";
+			cin >> a;
+    			if (a <= 0) {
+				cout << "Ошибка: сторона должна быть больше нуля.\n";
+			} else {
+        			cout << "Диагональ = " << cubeDiagonal(a) << "\n";
+			}
     			break;
 		}
             	// === КОНЕЦ БЛОКА ОБРАБОТКИ ===
