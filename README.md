@@ -14,3 +14,4 @@
 ```
 g++ main.cpp Zhdanov.cpp Peshnyak.cpp -o app
 ./app
+```
